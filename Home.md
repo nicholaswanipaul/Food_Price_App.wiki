@@ -1,9 +1,7 @@
-### **Welcome to the Food_Price_App wiki!**
+#**## **Welcome to the Food Price App wiki!****
 
-This is a machine learning project, the project was undertaken with the main aim of building a platform for forecasting food prices in South Sudan, data for the 
-project was obtained from the  Humanitarian Data Exchange (HDX) which is an open platform for sharing data across crises and organisations. The methodogy adopted 
-in implementing this project was based on the Cross Industry Standard Process for Data Mining (CRISP-DM). Hence the following steps where undertaken
-to complete the project;-
+This is a machine learning project undertaken with the main aim of building a platform for forecasting food prices in South Sudan, data for the 
+project was obtained from the  Humanitarian Data Exchange (HDX) which is an open source platform for sharing data across humanitarain organisations, The Cross Industry Standard Process for Data Mining (CRISP-DM) was adopted as the methodology to guide the implementation of  this project through out the project in a number of times guidance where sought from CRISP-DM website found [here](https://www.datascience-pm.com/crisp-dm-2/) Hence the following steps where undertaken to complete the project;-
 
 1. Business understanding – What does the business need?
 2. Data understanding – What data do we have / need? Is it clean?
@@ -14,23 +12,13 @@ to complete the project;-
 
 The description of the above steps in the context of this project is as follows.
 
-A. Business problem/ solution description.
+**### A. Business problem/ solution description.**
 After more than 20 years of civil war which ended in 2005 and further out break of civil war back in 2013, South Sudan is one of the most food insecured 
-Countries in Africa, according to https://www.ipcinfo.org/ which rate countries according to their food security status, South Sudan is currently in IPC level 4 
-which indicates an emeregency situation. the food security situation amplified by climatic factors such as flooding which has reduced agricultural outputs and
-hence a heavy relaince on imported foods.
+Countries in Africa, according to [IPC](https://www.ipcinfo.org/)  which rate countries according to their food security status, South Sudan is currently at IPC level 4  which indicates an emeregency situation, the food security situation is further amplified by climatic factors such as flooding which has reduced agricultural outputs and hence a heavy reliance on imported foods.
 
-As a result of this problem many humanitarian actors currently play a crucial role in finding solutions to this problem, these actors include international
-Organizations such as the World Food Programme, World Bank, NGOS and the government of South Sudan. To achieve their goals,The stakeholders relay heavily on
-data sharing , The World Food Programme forexample is an active contributor of data to the Humanitarian Data Exchange, the organization uploads data on
-food prices on monthly bases to the platform , an example of this data can be found on this
-link https://data.humdata.org/dataset/wfp-food-prices-for-south-sudan. The Data is uploaded on either excel or csv format, 
-however the data has many missing values, lack visuals and analysis to help communicate infoirmation better to the stakeholders.
+As a result of this problem many humanitarian actors currently play a crucial role in finding solutions to this problem, these actors include international organizations such as the World Food Programme, World Bank, NGOS and the government of South Sudan. To achieve their goals,The stakeholders relay heavily on data sharing , The World Food Programme for example is an active contributor of data to the Humanitarian Data Exchange portal, the organization uploads data on food prices on monthly bases to the platform , an example of this data can be found on this [link](https://data.humdata.org/dataset/wfp-food-prices-for-south-sudan) . The Data is uploaded on either excel or csv format,  however the data has many missing values, lack visuals and analysis to help communicate information better to the stakeholders.
 
-The goal of this project is to develop a machine learning model that will learn from the data on food prizes submitted by the World Food Programme 
-to better communicate data and forecast food prices. This can be achieve through data cleaning, featuring engineering,
-machine learning model training and building a dashboard to show essesntial visualizations and model deployment to 
-forecast food prices in the future to better prepare oranization respond to food situation in the country
+The goal of this project is to develop a machine learning model that will learn from the data on food prices submitted by the World Food Programme to better communicate data and forecast food prices. This can be achieve through data cleaning, featuring engineering, machine learning model training and building a dashboard to show essesntial visualizations and model deployment to forecast food prices in the future to better prepare organization respond to food situation in the country
 
 B. Data understanding
 As stated earlier on the data was obtained from the HDX website from this link 
