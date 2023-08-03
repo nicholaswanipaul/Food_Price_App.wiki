@@ -56,4 +56,13 @@ Two main evaluation methods were used to analyse the accuracy of each model, the
 
 F. Deployment
 
-After evaluation the model was packaged using the joblib library. the packaged model was later uploaded to git hub, a dashboard was built using python and equally uploaded to github, streamlit was used as the visulization library.  the project can be viewed [here](https://foodpriceapp.streamlit.app/). 
+After evaluation the model was packaged using the joblib library. the packaged model was later uploaded to git hub, a dashboard was built using python and equally uploaded to github, streamlit was used as the visulization library.  the project can be viewed [here](https://foodpriceapp.streamlit.app/).
+
+The code for the dashboard was uploaded to githup and can be accessed [here](https://github.com/nicholaswanipaul/Food_Price_App/tree/main) 
+
+conclusion:
+Generally, the project was time consuming and requires more time, the dashboard needs further improvement forexample the visualization can be improved 
+to look beautiful and more other visualizations can be added. the whole dashboard can equally be made dynamic forexample to allow display of data for specific state, town or market.
+
+Lastly, I learned alot while doing this project, I will continue to focus to improve my skills in data science given the resources availed to us by ADS
+and I thank you madam JOY for the great insights during the 3 months training with ADS. 
