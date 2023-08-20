@@ -1,4 +1,7 @@
-#**## **Welcome to the Food Price App wiki!****
+# Using Data and machine Learning to predict Food Prices in South Sudan
+***
+Researcher: Nicholas Wani Paul (MSc. Info. system, Kobe Institute of Computing, Kobe, Japan)
+# Abstract
 
 This is a machine learning project undertaken with the main aim of building a platform for forecasting food prices in South Sudan, data for the 
 project was obtained from the  Humanitarian Data Exchange (HDX) which is an open source platform for sharing data across humanitarain organisations, The Cross Industry Standard Process for Data Mining (CRISP-DM) was adopted as the methodology to guide the implementation of  this project through out the project in a number of times guidance where sought from CRISP-DM website found [here](https://www.datascience-pm.com/crisp-dm-2/) Hence the following steps where undertaken to complete the project;-
@@ -9,6 +12,8 @@ project was obtained from the  Humanitarian Data Exchange (HDX) which is an open
 4. Modeling – What modeling techniques should we apply?
 5. Evaluation – Which model best meets the business objectives?
 6. Deployment – How do stakeholders access the results?
+
+# Methodology
 
 The description of the above steps in the context of this project is as follows.
 
@@ -60,9 +65,8 @@ After evaluation the model was packaged using the joblib library. the packaged m
 
 The code for the dashboard was uploaded to githup and can be accessed [here](https://github.com/nicholaswanipaul/Food_Price_App/tree/main) 
 
-conclusion:
+# conclusion
 Generally, the project was time consuming and requires more time, the dashboard needs further improvement forexample the visualization can be improved 
-to look beautiful and more other visualizations can be added. the whole dashboard can equally be made dynamic forexample to allow display of data for specific state, town or market.
+to look beautiful and more other visualizations can be added. the whole dashboard can equally be made dynamic for example to allow display of data for specific state, town or market.
 
-Lastly, I learned alot while doing this project, I will continue to focus to improve my skills in data science given the resources availed to us by ADS
-and I thank you madam JOY for the great insights during the 3 months training with ADS. 
+
